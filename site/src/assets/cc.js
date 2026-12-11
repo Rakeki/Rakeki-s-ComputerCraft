@@ -44,7 +44,8 @@
       let html = "";
       this.cells.forEach((row, y) => {
         let run = null;
-        const flush = () => { if (run) html += `<span style="color:${PALETTE[run.fg]};background:${PALETTE[run.bg]}">${esc(run.text)}</span>`; };
+        const pal = this.palette ? { ...PALETTE, ...this.palette } : PALETTE;
+        const flush = () => { if (run) html += `<span style="color:${pal[run.fg]};background:${pal[run.bg]}">${esc(run.text)}</span>`; };
         row.forEach((c, x) => {
           if (cursor && cursor.x === x + 1 && cursor.y === y + 1) {
             flush(); run = null;

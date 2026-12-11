@@ -212,8 +212,20 @@ end
 
 -- Frame t of the current animation; each frame is painted once per screen
 -- size, unless keeping them all would take too much memory (long loops on big monitors).
+-- The animation's own shades, CC's for the rest (set on the frame's window:
+-- showing it hands its palette to the monitor).
+local HEX_DIGITS = "0123456789abcdef"
+local function setPalette(win, palette)
+  for i = 1, 16 do
+    local c = 2 ^ (i - 1)
+    local own = palette and palette[HEX_DIGITS:sub(i, i)]
+    if own then win.setPaletteColour(c, own) else win.setPaletteColour(c, term.nativePaletteColour(c)) end
+  end
+end
+
 local function draw(t)
   local win, w, h = display:frame()
+  setPalette(win, current and current.a.palette)
   if not current then
     message(win, w, h)
     return display:show()

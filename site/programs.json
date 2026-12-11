@@ -2254,7 +2254,8 @@
     { "name": "dancing-banana", "file": "dancing-banana.lua", "title": "Dancing banana", "tagline": "A banana wiggling, bouncing, waving its arms and kicking its legs in front of sliding stripes.", "kind": "code" },
     { "name": "turtle-meadow", "file": "turtle-meadow.lua", "title": "Turtle meadow", "tagline": "ComputerCraft turtles pottering across a meadow full of flowers, under the sun and drifting clouds.", "kind": "code" },
     { "name": "trex-grabber", "file": "trex-grabber.lua", "title": "T-rex with a grabber", "tagline": "A T-rex in sunglasses, arms far too short, fetching a cookie off the table with an extendo grabber.", "kind": "code" },
-    { "name": "dvd-bounce", "file": "dvd-bounce.lua", "title": "DVD logo", "tagline": "The DVD logo bouncing round a black screen, changing colour every time it hits an edge.", "kind": "code" }
+    { "name": "dvd-bounce", "file": "dvd-bounce.lua", "title": "DVD logo", "tagline": "The DVD logo bouncing round a black screen, changing colour every time it hits an edge.", "kind": "code" },
+    { "name": "chosen-architect", "file": "chosen-architect.lua", "title": "ChosenArchitect banner", "tagline": "CHOSENARCHITECT in tall orange letters on a white band across a light blue screen, sized to fit any monitor.", "kind": "code" }
   ],
   "libraries": [
     {

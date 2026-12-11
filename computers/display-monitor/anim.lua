@@ -13,6 +13,7 @@
 --   return {
 --     title = "Campfire",     -- shown by 'display list' (default: the file name)
 --     frameTime = 0.2,        -- seconds per frame (default 0.2)
+--     palette = { ["3"] = 0xB4D5DF }, -- optional: your own shade for a blit colour while it shows
 --
 --     -- pixel art, made bigger to fit the screen:
 --     frames = {              -- each frame: rows of letters, one per pixel
@@ -156,6 +157,15 @@ function anim.load(source, name)
   if type(a) ~= "table" then return nil, "it should return a table" end
   a.title = type(a.title) == "string" and a.title or name or "animation"
   a.frameTime = math.max(MIN_FRAME_TIME, tonumber(a.frameTime) or DEFAULT_FRAME_TIME)
+  local palette = {}
+  if type(a.palette) == "table" then
+    for k, v in pairs(a.palette) do
+      if type(k) == "string" and #k == 1 and HEX:find(k, 1, true) and type(v) == "number" and v >= 0 and v <= 0xFFFFFF then
+        palette[k] = math.floor(v)
+      end
+    end
+  end
+  a.palette = palette
   if type(a.draw) == "function" then
     a.length = math.floor(tonumber(a.length) or 0)
     if a.length < 1 then return nil, "a draw animation needs length (how many frames)" end

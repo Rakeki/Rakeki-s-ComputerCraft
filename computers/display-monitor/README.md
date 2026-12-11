@@ -34,6 +34,7 @@ Animations so far (the website plays each one on the program's page):
 - **turtle-meadow**: ComputerCraft turtles pottering across a meadow of flowers
 - **trex-grabber**: a T-rex in sunglasses fetching a cookie with an extendo grabber
 - **dvd-bounce**: the DVD logo bouncing round the screen, a new colour every bounce
+- **chosen-architect**: the CHOSENARCHITECT banner, orange letters on a white band across light blue, sized to the monitor
 
 ## Files
 
@@ -109,7 +110,10 @@ return { title = "Blob", length = 8, frameTime = 0.2, draw = draw }
 ```
 
 [`dino-run.lua`](../../animations/dino-run.lua) and the others are built that
-way. Make the last frame lead into the first and it loops without a jump; for
+way. `palette = { ["3"] = 0xB4D5DF }` gives a blit colour your own shade
+while the animation is on (the others keep CC's), and a draw function may
+use CC's 2 x 3 block characters (128-159) for finer detail, as
+[`chosen-architect.lua`](../../animations/chosen-architect.lua) does. Make the last frame lead into the first and it loops without a jump; for
 something that crosses the screen, work its path out from `w` so it goes a
 whole number of times round in a loop (`turtle-meadow`, `dvd-bounce`).
 
