@@ -10,7 +10,8 @@
 
 A whole storage room on one computer, for the first days of a world. Every
 chest, barrel, drawer (Functional Storage, Storage Drawers) and
-Sophisticated Storage chest or barrel on the cable becomes one store. Drop
+Sophisticated Storage chest or barrel and Create item vault on the cable
+becomes one store. Drop
 things in the input chest and they're put away; search on the computer, or
 tap the monitor, and they're sent to the output chest. Every furnace, blast
 furnace and smoker on the same cable is kept busy too.
@@ -159,6 +160,8 @@ minute, so it notices what RS took or added.
   controllers aren't used: they show items that are already in other
   drawers, so everything would count twice. Put modems on the drawers
   themselves.
+- A Create item vault is one store however many blocks it is: give it only
+  one wired modem, or everything in it counts twice.
 - Ender chests, hoppers and machines on the cable are left alone (`stash check`
   lists every block and what it's taken for). To keep a
   chest for yourself, add it under Not storage in setup.

@@ -23,7 +23,7 @@
 
 -- Inventories that count as storage, matched against the peripheral type
 -- (e.g. "minecraft:chest"). Furnaces, hoppers and turtles never do.
-local STORAGE_TYPES = { "chest", "barrel", "shulker_box", "crate", "drawer" }
+local STORAGE_TYPES = { "chest", "barrel", "shulker_box", "crate", "drawer", "vault" } -- vault: Create's item vault
 local BULK = 256 -- items: with this many of an item stored, it goes in the roomiest storage first
 local SMALL = 128 -- items: with fewer than this, it may be moved out of roomy storage to make room for bulk
 local TIDY_MOVES = 16 -- most stacks one tidy moves (each move takes a few ticks)

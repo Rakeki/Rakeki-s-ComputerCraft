@@ -23,8 +23,8 @@ from what's stored here and has this computer load its crafting turtles'
 chests. That way a modpack's thousands of recipes never slow down item
 requests. See [Crafting](#crafting).
 
-With chests, every chest and barrel on the computer's wired network is
-storage, except the ones you choose for:
+With chests, every chest, barrel and Create item vault on the computer's
+wired network is storage, except the ones you choose for:
 
 - **Input chest:** anything you drop in here is put away within a couple of
   seconds, into a chest that already holds that item if there is one.
@@ -369,7 +369,7 @@ and set **Store items in** to the ME system. A Refined Storage system with an
 ![The storage system: chests joined by full-block modems and cable, the input, output, fuel and transfer chests, the computer and monitor](preview/setup.svg)
 
 1. Place the computer and at least three chests (an input, an output, and one
-   or more for storage). Double chests and barrels work. With an ME or RS
+   or more for storage). Double chests, barrels and Create item vaults work. With an ME or RS
    system, you only need the input and output chests, plus a transfer chest
    for the smelter or crafting turtle.
 2. Connect each chest to the network. A small wired modem only goes on a
@@ -520,7 +520,10 @@ and under Far-away workers here).
   pulls items through it and sends items home, from any distance. Give the
   storage computer an ender modem for that.
 - A turtle's chest can't be the input, output, fuel or transfer chest, and
-  only chests, barrels, shulker boxes and crates count (never furnaces). A missing input or output chest, or a
+  only chests, barrels, shulker boxes and crates count (never furnaces).
+- A Create item vault is one big store, however many blocks it is. Put only
+  one wired modem on it: every block reaches the same items, so a second
+  modem would make it count everything twice. A missing input or output chest, or a
   missing bridge in ME or RS mode, stops it.
 - If it shows 0 items in ME or RS mode, the bridge is probably not on the
   system's grid: it needs power and, for AE2, a free channel (use a dense

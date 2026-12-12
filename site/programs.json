@@ -1316,7 +1316,7 @@
         ["Needs", "one computer"]
       ],
       "features": [
-        "Every chest, barrel, drawer and Sophisticated Storage chest or barrel on the cable is one store",
+        "Every chest, barrel, drawer, Sophisticated Storage chest or barrel and Create item vault on the cable is one store",
         "Drawers go to the items taking the most chest slots (2 stacks or more), swapped as that changes; bulk without a drawer into the storage with the most stack upgrades; small amounts into plain chests",
         "Each kind of item (ores, wood, stone, food, gear, each mod's items) keeps to its own chests; part stacks are merged; upgraded storage is packed with the items that save the most slots",
         "Every 15 s a few stacks of bulk are moved out of plain chests, so their slots stay free",

@@ -31,7 +31,7 @@
 -- Types of storage, matched against the peripheral type
 -- ("minecraft:chest", "sophisticatedstorage:barrel", "functionalstorage:oak_1").
 local STORAGE_TYPES = { "chest", "barrel", "shulker_box", "crate", "drawer", "functionalstorage:", "storagedrawers:",
-  "sophisticatedstorage:" }
+  "sophisticatedstorage:", "vault" } -- vault: Create's item vault
 -- Types that are never storage even if they match: an ender chest shares its
 -- items with one far away, controllers show every drawer they reach (each
 -- item would count twice), compacting drawers show one item as three.
